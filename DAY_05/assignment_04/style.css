@@ -1,0 +1,336 @@
+
+:root {
+    --navy: #12365d;
+    --navy-dark: #0c2949;
+    --yellow: #ffbd3f;
+    --page-bg: #f1f6fa;
+    --text: #173451;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", Arial, sans-serif;
+    color: var(--text);
+    background: var(--page-bg);
+}
+
+/* Navbar */
+.site-navbar {
+    min-height: 70px;
+    background: var(--navy);
+    box-shadow: 0 2px 10px rgba(0,0,0,.12);
+}
+
+.brand-mark {
+    width: 42px;
+    height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--yellow);
+    color: var(--navy-dark);
+    font-size: 20px;
+    font-weight: 800;
+    margin-right: 12px;
+}
+
+.brand-name {
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.brand-tagline {
+    color: #d8e3ef;
+    font-size: 10px;
+}
+
+.navbar .nav-link {
+    color: #f4f7fb;
+    font-size: 13px;
+    padding: 12px 13px !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--yellow);
+}
+
+.navbar-toggler {
+    border-color: white;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+/* Hero */
+.hero {
+    min-height: 370px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(8,31,55,.78), rgba(8,31,55,.82)),
+        url("sunbeam-img.jpg") center/cover no-repeat;
+    padding: 70px 18px;
+}
+
+.hero-content {
+    max-width: 760px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 800;
+}
+
+.hero p {
+    max-width: 610px;
+    margin: 14px auto 25px;
+    color: #f0f4f8;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.btn-admission {
+    background: var(--yellow);
+    color: #183653;
+    border: 0;
+    padding: 12px 25px;
+    font-weight: 700;
+}
+
+.btn-admission:hover {
+    background: #ffca61;
+    color: #183653;
+}
+
+.about-hero {
+    padding: 62px 18px;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(8,31,55,.78), rgba(8,31,55,.82)),
+        url("sunbeam-img.jpg") center/cover no-repeat;
+}
+
+.about-hero h1 {
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 800;
+}
+
+.about-hero p {
+    max-width: 670px;
+    margin: 12px auto 0;
+    color: #f0f4f8;
+}
+
+.about-section {
+    padding: 60px 0;
+    background: var(--page-bg);
+}
+
+.about-section h2 {
+    color: #173a5c;
+    font-weight: 800;
+}
+
+.about-section p {
+    color: #687783;
+    line-height: 1.75;
+}
+
+.about-image-wrap {
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(25,55,80,.14);
+}
+
+.about-image-wrap img {
+    width: 100%;
+    min-height: 280px;
+    object-fit: cover;
+}
+
+.about-card {
+    height: 100%;
+    padding: 27px 24px;
+    background: white;
+    border-radius: 11px;
+    border-bottom: 4px solid var(--yellow);
+    box-shadow: 0 5px 18px rgba(25,55,80,.07);
+}
+
+.about-card h3 {
+    color: #173a5c;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+/* Common sections */
+.courses-section,
+.admission-section,
+.contact-section {
+    padding: 52px 0 60px;
+    background: var(--page-bg);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    color: #173a5c;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.section-heading p {
+    color: #6d7c89;
+    font-size: 14px;
+}
+
+/* Course cards */
+.course-card {
+    height: 100%;
+    min-height: 220px;
+    padding: 27px 22px;
+    text-align: center;
+    background: white;
+    border: 1px solid #edf0f3;
+    border-bottom: 4px solid var(--yellow);
+    border-radius: 11px;
+    box-shadow: 0 5px 18px rgba(25,55,80,.07);
+    transition: .2s;
+}
+
+.course-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(25,55,80,.12);
+}
+
+.course-icon {
+    font-size: 34px;
+    margin-bottom: 19px;
+}
+
+.course-card h3 {
+    color: #173a5c;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.course-card p {
+    color: #687783;
+    font-size: 12.5px;
+    line-height: 1.65;
+}
+
+/* Forms */
+.admission-section {
+    background: #eaf1f8;
+}
+
+.admission-form-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px 32px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(22,49,75,.10);
+}
+
+.form-label {
+    color: #173a5c;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.form-control,
+.form-select {
+    min-height: 42px;
+    font-size: 13px;
+}
+
+.btn-submit {
+    min-height: 43px;
+    color: white;
+    background: var(--navy);
+    border: 0;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.btn-submit:hover {
+    color: white;
+    background: var(--navy-dark);
+}
+
+.form-message {
+    color: #176b3a;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* Footer */
+.site-footer {
+    padding: 28px 0 0;
+    color: #e8eef5;
+    text-align: center;
+    background: var(--navy);
+}
+
+.site-footer h5 {
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.footer-details {
+    color: #d7e1eb;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.footer-bottom {
+    padding: 16px 0;
+    border-top: 1px solid rgba(255,255,255,.12);
+    font-size: 11px;
+}
+
+/* Responsive */
+@media (max-width: 767.98px) {
+    .navbar-collapse {
+        padding-top: 10px;
+        border-top: 1px solid rgba(255,255,255,.12);
+        margin-top: 10px;
+    }
+
+    .navbar .nav-link {
+        padding: 9px 0 !important;
+    }
+
+    .hero {
+        min-height: 330px;
+        padding: 55px 18px;
+    }
+
+    .courses-section,
+    .admission-section,
+    .contact-section {
+        padding: 40px 0;
+    }
+
+    .admission-form-card {
+        padding: 23px 18px;
+    }
+}
