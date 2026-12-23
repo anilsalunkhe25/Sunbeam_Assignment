@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Counter Application</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="container">
+    <section class="card" aria-label="Counter Application">
+      <div class="header">
+        <div class="header-icon" aria-hidden="true">#</div>
+        <h1>Counter Application</h1>
+      </div>
+
+      <div class="display-box">
+        <div id="count" class="zero">0</div>
+      </div>
+
+      <div class="controls">
+        <button id="decrement-btn" type="button">- Decrement</button>
+        <button id="increment-btn" type="button">+ Increment</button>
+        <button id="reset-btn" type="button">&#8635; Reset</button>
+      </div>
+    </section>
+
+    <section class="legend" aria-label="Value color guide">
+      <div class="legend-card">
+        <div class="legend-value positive">5</div>
+        <div class="legend-label">(Positive Value)</div>
+      </div>
+      <div class="legend-card">
+        <div class="legend-value negative">-3</div>
+        <div class="legend-label">(Negative Value)</div>
+      </div>
+      <div class="legend-card">
+        <div class="legend-value zero">0</div>
+        <div class="legend-label">(Zero Value)</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

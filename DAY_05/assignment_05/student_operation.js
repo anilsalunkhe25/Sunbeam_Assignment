@@ -1,5 +1,4 @@
 import data from './data.js';
-
 // 1. Display all student records.
 // for(let student of data.students){
 //     console.log(student);

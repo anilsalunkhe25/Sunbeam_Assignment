@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card" aria-label="To-Do List Application">
+    <div class="header">
+      <div class="header-icon" aria-hidden="true">&#10003;</div>
+      <h1>To-Do List</h1>
+    </div>
+
+    <form id="todo-form" class="input-row">
+      <input
+        id="todo-input"
+        type="text"
+        placeholder="Enter a task..."
+        autocomplete="off"
+      />
+      <button type="submit" class="add-btn">+ Add Task</button>
+    </form>
+
+    <div class="stats" aria-live="polite">
+      <div class="stat-pill total">
+        <span>Total Tasks:</span>
+        <strong id="total-count">0</strong>
+      </div>
+      <div class="stat-pill completed">
+        <span>Completed:</span>
+        <strong id="completed-count">0</strong>
+      </div>
+    </div>
+
+    <ul id="todo-list" class="todo-list"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
